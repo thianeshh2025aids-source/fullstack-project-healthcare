@@ -1,0 +1,6 @@
+{
+  "name": "ClarityCare HMS",
+  "description": "Full-stack AI-powered healthcare management system for clinical triage, electronic health records, scheduling, prescriptions, and diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
